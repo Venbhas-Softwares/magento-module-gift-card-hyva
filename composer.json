@@ -1,23 +1,27 @@
 {
     "name": "venbhas/module-gift-card-hyva",
-    "description": "Hyvä compatibility for Venbhas GiftCard module.",
+    "description": "Hyvä storefront integration for Venbhas Gift Card.",
     "type": "magento2-module",
     "version": "1.0.0",
-    "license": "OSL-3.0",
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0",
+        "venbhas/module-gift-card": "^1.0"
+    },
+    "license": [
+        "proprietary"
+    ],
     "authors": [
         {
             "name": "Venbhas",
             "email": "support@venbhas.com"
         }
     ],
-    "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
-        "hyva-themes/magento2-theme-module": "*",
-        "venbhas/module-gift-card": "*"
-    },
     "autoload": {
         "files": [
             "registration.php"
-        ]
+        ],
+        "psr-4": {
+            "Venbhas\\GiftCardHyva\\": ""
+        }
     }
 }
