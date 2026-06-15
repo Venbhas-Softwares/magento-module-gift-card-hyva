@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <!-- Luma placements are replaced by a single block inside the Hyvä product form. -->
+        <referenceBlock name="venbhas.giftcard.fields.main" remove="true"/>
+        <referenceBlock name="venbhas.giftcard.fields.options" remove="true"/>
+        <referenceBlock name="product.info.form">
+            <block class="Venbhas\GiftCard\Block\Product\View\Fields"
+                   name="venbhas.giftcard.fields.hyva"
+                   template="Venbhas_GiftCardHyva::product/view/fields.phtml"
+                   ifconfig="venbhas_giftcard/general/enabled"
+                   before="-"/>
+        </referenceBlock>
+        <referenceContainer name="before.body.end">
+            <block class="Magento\Framework\View\Element\Template"
+                   name="venbhas.giftcard.hyva.product_fields_js"
+                   template="Venbhas_GiftCardHyva::js/product-fields.phtml"
+                   ifconfig="venbhas_giftcard/general/enabled"/>
+        </referenceContainer>
+    </body>
+</page>

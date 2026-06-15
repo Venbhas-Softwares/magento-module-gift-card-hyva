@@ -1,0 +1,14 @@
+<?php
+/**
+ * Hyvä storefront script loader for gift card product fields.
+ *
+ * @var \Magento\Framework\View\Element\Template $block
+ * @var \Magento\Framework\Escaper $escaper
+ */
+?>
+<script
+    src="<?= $escaper->escapeUrl(
+        $block->getViewFileUrl('Venbhas_GiftCardHyva::js/product-fields.js')
+    ) ?>"
+    defer
+></script>

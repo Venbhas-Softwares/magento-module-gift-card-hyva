@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="venbhas.giftcard.account.transactions">
+            <arguments>
+                <argument name="pager_template" xsi:type="string">
+                    Venbhas_GiftCardHyva::account/transactions-pager.phtml
+                </argument>
+            </arguments>
+            <action method="setTemplate">
+                <argument name="template" xsi:type="string">
+                    Venbhas_GiftCardHyva::account/transactions.phtml
+                </argument>
+            </action>
+        </referenceBlock>
+        <referenceContainer name="before.body.end">
+            <block class="Magento\Framework\View\Element\Template"
+                   name="venbhas.giftcard.hyva.add_giftcard_js"
+                   template="Venbhas_GiftCardHyva::js/add-giftcard.phtml"/>
+        </referenceContainer>
+    </body>
+</page>
